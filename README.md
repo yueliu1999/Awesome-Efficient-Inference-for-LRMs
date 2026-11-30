@@ -84,6 +84,7 @@ If you find this repository helpful for your research, we would greatly apprecia
 | 2025.06 | **Steering LLM Thinking with Budget Guidance** |   arXiv'25     | [link](https://arxiv.org/abs/2506.13752) |        [link](https://github.com/UMass-Embodied-AGI/BudgetGuidance)      |
 | 2025.06 | **Exploring and Exploiting the Inherent Efficiency within Large Reasoning Models for Self-Guided Efficiency Enhancement** |   arXiv'25     | [link](https://arxiv.org/abs/2506.15647) |        -      |
 | 2025.05 | **REA-RL: Reflection-Aware Online Reinforcement Learning for Efficient Reasoning** |   arXiv'25     | [link](https://arxiv.org/abs/2505.19862) |        [link](https://github.com/hexuandeng/REA-RL)      |
+| 2025.05 | **Interleaved Reasoning for Large Language Models via Reinforcement Learning** |   arXiv'25     | [link](https://arxiv.org/abs/2505.19640) |        -      |
 | 2025.05 | **Can Pruning Improve Reasoning? Revisiting Long-CoT Compression with Capability in Mind for Better Reasoning** |   arXiv'25     | [link](https://arxiv.org/abs/2505.14582) |  -  |
 | 2025.05 | **Long-Short Chain-of-Thought Mixture Supervised Fine-Tuning Eliciting Efficient Reasoning in Large Language Models** |   arXiv'25     | [link](https://arxiv.org/pdf/2505.03469) |        [link](https://github.com/ZGCA-AI4Edu/LS-Mixture)      |
 | 2025.05 | **ConCISE: Confidence-guided Compression in Step-by-step Efficient Reasoning** |   arXiv'25     | [link](https://arxiv.org/abs/2505.19756) |        -      |
