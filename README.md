@@ -152,7 +152,7 @@ If you find this repository helpful for your research, we would greatly apprecia
 
 | Time | Title   |  Venue   | Paper | Code |
 | ---- | ------- | :------: | :---: | :--: |
-| 2026.11 | **Not All Loops Cost the Same: Phase-Dependent Depth for Serving Looped Transformers** |   arXiv'26     | [link](https://arxiv.org/abs/2611.07211) |        -      |
+| 2026.11 | **Not All Loops Cost the Same: Phase-Dependent Depth for Serving Looped Transformers** |   arXiv'26     | [link](https://arxiv.org/abs/2611.07211) |        [link](https://github.com/ZhixuDu/LoopDuet)      |
 | 2026.05 | **Selective Latent Thinking: Adaptive Compression of LLM Reasoning Chains** |   arXiv'26     | [link](https://arxiv.org/abs/2605.25745) |        [link](https://github.com/hunshi34/SLT)      |
 | 2026.05 | **LatentRAG: Latent Reasoning and Retrieval for Efficient Agentic RAG** |   arXiv'26     | [link](https://arxiv.org/abs/2605.06285) |        -      |
 | 2026.04 | **Thinking Without Words: Efficient Latent Reasoning with Abstract Chain-of-Thought** |   arXiv'26     | [link](https://arxiv.org/abs/2604.22709) |        -      |
